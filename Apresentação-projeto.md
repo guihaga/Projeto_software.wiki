@@ -1,0 +1,1 @@
+O trabalho consiste no desenvolvimento de um sistema para o pedido de uma pizza, uma central que distribui os pedidos conforme forem para as pizzarias afiliadas
